@@ -1,0 +1,15 @@
+/build/
+/build-san/
+/build-cov/
+/validation/.venv/
+/validation/node_modules/
+/dist/
+/bip39-dice
+/SHA256SUMS
+/SHA256SUMS.minisig
+*.o
+*.gcda
+*.gcno
+*.gcov
+__pycache__/
+

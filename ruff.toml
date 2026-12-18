@@ -1,0 +1,19 @@
+# Top-level settings (no [tool.ruff] wrapper needed)
+line-length = 100
+target-version = "py312"
+
+[lint]
+# Enable Pyflakes (F), pycodestyle (E/W), isort (I), pyupgrade (UP), bugbear (B), simplify (SIM)
+select = ["E", "F", "W", "I", "UP", "B", "SIM"]
+ignore = ["E501"] # Let the formatter handle line length
+
+[lint.isort]
+combine-as-imports = true
+force-sort-within-sections = true
+# known-first-party = ["your_package_name"]
+
+[format]
+quote-style = "double"
+indent-style = "space"
+docstring-code-format = true
+

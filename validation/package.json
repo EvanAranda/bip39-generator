@@ -1,0 +1,8 @@
+{
+  "name": "bip39-dice-validation",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@scure/bip39": "2.5.0"
+  }
+}

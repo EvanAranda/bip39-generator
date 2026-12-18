@@ -1,0 +1,22 @@
+Third-party notices
+===================
+
+BIP39 English wordlist
+----------------------
+
+The file src/bip39/wordlist.c is generated from the official BIP39 English
+wordlist:
+
+    https://github.com/bitcoin/bips/blob/master/bip-0039/english.txt
+
+The BIP39 wordlist is distributed under the MIT license. The SHA-256 of the
+source wordlist is:
+
+    2f5eed53a4727b4bf8880d8f3f199efc90e58503646d9ff8eff3a2ed3b24dbda
+
+BIP39 test vectors
+------------------
+
+The files tests/bip39_vectors.h and src/security/blocklist_data.h are
+generated from the public BIP39 English test vectors. Those vectors are
+public test data and must never be used for real funds.
